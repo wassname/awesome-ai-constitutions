@@ -349,6 +349,10 @@ Oldest first.
 - [EigenBench](https://arxiv.org/abs/2509.01938) (2025). Models judge each other against a constitution; the judgments are combined into one score per model, with no ground-truth labels. [code](https://github.com/jchang153/EigenBench)
 - [Stress-Testing Model Specs](https://arxiv.org/abs/2510.07686) (2025). Value trade-off scenarios that expose contradictions and gaps in model specs.
 - [Open Character Training](https://arxiv.org/abs/2511.01689) (2025). Persona constitutions trained in with DPO and introspection SFT. [code](https://github.com/maiush/OpenCharacterTraining)
+- [MoralReason](https://arxiv.org/abs/2511.12271) (2025). Reinforcement learning rewards moral decisions and reasoning under utilitarian, deontological and virtue-ethics frameworks.
+<!-- PI/OpenAI: MoralReason entry checked against the paper's abstract. -->
+- [Six Llamas](https://arxiv.org/abs/2604.18404) (2026). Five LoRA variants of Llama 3.1 8B trained on religious texts, compared with an unmodified control on ethical reasoning prompts.
+<!-- PI/OpenAI: Six Llamas entry checked against the paper's abstract. -->
 - [Model Spec Midtraining](https://arxiv.org/abs/2605.02087) (2026). Synthetic documents about the spec before alignment fine-tuning. [code](https://github.com/chloeli-15/model_spec_midtraining)
 - [How Well Do Models Follow Their Constitutions?](https://arxiv.org/abs/2605.24229) (2026). External audit of Claude and GPT models against their own lab's document. [code](https://github.com/ajobi-uhc/constitution-audits)
 - [Teaching Claude Why](https://alignment.anthropic.com/2026/teaching-claude-why/) (2026). [replication](https://github.com/Matthew-Bozoukov/teaching_claude_why_replication)
