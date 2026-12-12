@@ -364,6 +364,8 @@ Oldest first.
 - [Constitutional adapters](https://arxiv.org/abs/2609.36657) (2026). Steering vectors and LoRA adapters trained on documents about Claude's constitution, minus a placebo. [code](https://github.com/safety-research/constitutional-adapters)
 - [Character Training for Risk-Averse Agents](https://arxiv.org/abs/2609.38093) (2026). A risk-aversion constitution trained in by on-policy distillation from the model prompted with it; tests which ways of writing it work. [code](https://github.com/arav-dhoot/risk-averse-character-training)
 - [Constitutional grafting](https://github.com/wassname/constitutional_grafting) (2026). Trains a constitution into a base model cheaply and grafts it onto the instruct model, using [grafting](https://arxiv.org/abs/2610.00767). By wassname; work in progress.
+- [Character from Constitutions](https://constitutions.wassname.com/) (2026). Constitutions from different traditions trained into the same open model and tested on new moral dilemmas. Each question page shows the replies side by side, including the untrained model and the model given the constitution as a prompt. By wassname; work in progress, open to contributed constitutions.
+<!-- PI/Claude (cg2_opus), 2026-12-12 -->
 
 ## Essays
 
