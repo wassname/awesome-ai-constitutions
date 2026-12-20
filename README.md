@@ -383,6 +383,7 @@ Oldest first.
 - [Constitutional-AI-awesome-papers](https://github.com/minbeomkim/Constitutional-AI-awesome-papers). Earlier paper list, last updated 2024.
 - [Hugging Face Constitutional AI collection](https://huggingface.co/collections/alignment-handbook/constitutional-ai). Open datasets and models trained on a constitution.
 - [OpenClaw SOUL.md template](https://docs.openclaw.ai/reference/templates/SOUL.md). A personality file for coding agents, given in the prompt rather than trained in.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Contributing
 
